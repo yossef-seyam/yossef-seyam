@@ -25,7 +25,6 @@
 | Project | What it shows | Stack |
 |---|---|---|
 | **ROAR rover firmware** *(team project)* | Firmware architecture, sensor drivers (GPS, IMU, load cell), CAN between boards, micro-ROS over FreeRTOS | STM32 · C · FreeRTOS · CAN · micro-ROS |
-| **Door Security System** *(repo coming soon)* | Two ATmega32 MCUs talking over UART, password logic, interrupts | AVR · Embedded C · Proteus |
 | [**XML Editor & Social Network Analyzer**](https://github.com/yossef-seyam/DSA-social-network-XML) | Stack-based XML validation/repair, graph analysis of users | C++ · Data Structures |
 | [**Library Management System**](https://github.com/yossef-seyam/Library-management-system) | Linked lists, CRUD, sorting in plain C | C |
 
